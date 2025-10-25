@@ -1,0 +1,142 @@
+{
+  "heading": "Identify and Correct Errors in Text",
+  "topics": [
+    {
+      "heading": "Identify and Correct Errors in Text",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Read the following passage and pick the word that is used incorrectly:<br><b> During the meeting, the chairperson tried to effect that everyone had enough information to make an informed decision. However, many felt that the details were insufficient.</b>"
+    ],
+    "options": [
+      { "text": "effect" },
+      { "text": "insufficient" },
+      { "text": "informed" },
+      { "text": "Chairperson" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Complete the following sentence using the correct option:<br><b> ______ going to bring their project folders tomorrow, as per the teacher’s instructions.</b>"
+    ],
+    "options": [
+      { "text": "They're" },
+      { "text": "Their" },
+      { "text": "There" },
+      { "text": "Theirs" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Read the following sentence and choose the option that explains why it is incorrect:<br><b> She waited for her friend to respond, but her incredulity made her felt unsure.</b>"
+    ],
+    "options": [
+      { "text": "\"Her\" should be \"she\"" },
+      { "text": "\"Respond\" should be \"response\"" },
+      { "text": "\"Felt\" should be \"feel\" because it's an infinitive after \"made\"" },
+      { "text": "\"Incredulity\" is an incorrect word" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Read the passage and select the pronoun that is used incorrectly:<br><b> Neither Henry nor his friends completed their homework because he were absent from class.</b>"
+    ],
+    "options": [
+      { "text": "Neither" },
+      { "text": "Their" },
+      { "text": "He" },
+      { "text": "Were" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Complete the sentence with the most contextually accurate word:<br><b> She was so _____ after the delay that she refused to listen to any explanations.</b>"
+    ],
+    "options": [
+      { "text": "happy" },
+      { "text": "furious" },
+      { "text": "mad" },
+      { "text": "annoyed" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Read the following passage and identify the incorrect word:<br><b> The scientist presented her data clearly, but the audience was effected by doubts about the experiment’s validity.</b>"
+    ],
+    "options": [
+      { "text": "presented" },
+      { "text": "effected" },
+      { "text": "doubts" },
+      { "text": "validity" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Complete the sentence, choosing the correct pronoun contraction:<br><b> _____ not going to believe the results until tomorrow.</b>"
+    ],
+    "options": [
+      { "text": "Its" },
+      { "text": "It" },
+      { "text": "Its'" },
+      { "text": "It's" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Read the sentence and choose the option explaining why it is incorrect:<br><b> If you're unsure of the answer, you should ask the teacher, whose always ready to help.</b>"
+    ],
+    "options": [
+      { "text": "\"Whose\" should be \"who's\" (contraction of \"who is\")" },
+      { "text": "\"Teacher\" should be \"teachers\"" },
+      { "text": "\"You're\" should be \"your\"" },
+      { "text": "\"Answer\" should be \"answers\"" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Read the passage and select the option with the most precise synonym to replace the underlined word:<br><b> Although the weather was <u><i>unpropitious</i></u>, the hikers began their journey anyway.</b>"
+    ],
+    "options": [
+      { "text": "favourable" },
+      { "text": "hostile" },
+      { "text": "unpredictable" },
+      { "text": "uncertain" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Read the sentence and choose the option explaining why it is incorrect:<br><b> Between you and I, the results of the experiment were unexpected.</b>"
+    ],
+    "options": [
+      { "text": "\"You and I\" should be \"you and me\" because it's the object of the preposition \"between\"" },
+      { "text": "\"Experiment\" should be \"experiments\"" },
+      { "text": "\"Results\" should be singular" },
+      { "text": "\"Unexpected\" should be \"unsure\"" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
